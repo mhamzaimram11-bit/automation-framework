@@ -1,0 +1,15 @@
+{
+  "default": {
+    "requireModule": ["ts-node/register"],
+    "require": [
+      "src/support/**/*.ts",
+      "src/steps/**/*.ts"
+    ],
+    "format": [
+      "progress-bar",
+      "json:reports/cucumber-report.json",
+      "./src/support/allure-reporter.ts"
+    ],
+    "paths": ["features/**/*.feature"]
+  }
+}
